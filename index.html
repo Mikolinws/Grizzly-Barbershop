@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="GRIZZLY — мужские стрижки, борода и уход в Уральске. Кунаева, 64.">
+    <meta name="description" content="Grizzly Barbershop — мужские стрижки в Уральске.">
     <meta name="theme-color" content="#101010">
 
     <title>GRIZZLY BARBERSHOP — Уральск</title>
 
+    <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header class="header">
@@ -37,606 +37,430 @@
             <a href="#services">Услуги</a>
             <a href="#reviews">Отзывы</a>
             <a href="#contacts">Контакты</a>
-            <a href="https://wa.me/77769241974" target="_blank" class="nav-button">
-                Записаться ↗
-            </a>
+            <a href="https://wa.me/77769241974" target="_blank" rel="noopener noreferrer" class="nav-button">Записаться ↗</a>
         </nav>
 
     </div>
 </header>
 
-
 <main>
 
-    <!-- ПЕРВЫЙ ЭКРАН -->
+<!-- HERO -->
 
-    <section class="hero" id="home">
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
 
-        <div class="hero-overlay"></div>
+    <div class="container hero-content">
 
-        <div class="container hero-content">
-
-            <div class="hero-label">
-                <span></span>
-                BARBERSHOP · УРАЛЬСК
-            </div>
-
-            <h1>
-                GRIZZLY<br>
-                <span>BARBERSHOP</span>
-            </h1>
-
-            <p class="hero-description">
-                Твой стиль. Твои правила.<br>
-                Мужские стрижки и уход с характером.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться."
-                   target="_blank"
-                   class="btn btn-primary">
-                    ЗАПИСАТЬСЯ <span>↗</span>
-                </a>
-
-                <a href="#services" class="btn btn-outline">
-                    НАШИ УСЛУГИ
-                </a>
-
-            </div>
-
-            <div class="hero-bottom">
-
-                <div>
-                    <strong>7+</strong>
-                    <span>ЛЕТ ОПЫТА</span>
-                </div>
-
-                <div>
-                    <strong>10:00 — 21:00</strong>
-                    <span>ЕЖЕДНЕВНО</span>
-                </div>
-
-                <div>
-                    <strong>УРАЛЬСК</strong>
-                    <span>КУНАЕВА, 64</span>
-                </div>
-
-            </div>
-
+        <div class="hero-label">
+            <span></span> BARBERSHOP · URALSK
         </div>
 
-        <div class="hero-number">01 / 03</div>
+        <h1>GRIZZLY<br><span>BARBERSHOP</span></h1>
 
-    </section>
+        <p class="hero-description">
+            Твой стиль. Твои правила.<br>
+            Мужские стрижки и уход с характером.
+        </p>
 
-
-    <!-- О БАРБЕРШОПЕ -->
-
-    <section class="about section" id="about">
-
-        <div class="container about-grid">
-
-            <div class="about-image">
-
-                <img
-                    src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=85"
-                    alt="Интерьер барбершопа"
-                >
-
-                <div class="image-label">
-                    GRIZZLY / УРАЛЬСК
-                </div>
-
-            </div>
-
-            <div class="about-content">
-
-                <div class="section-label">
-                    01 — О БАРБЕРШОПЕ
-                </div>
-
-                <h2>
-                    СТИЛЬ — ЭТО<br>
-                    <span>ХАРАКТЕР.</span>
-                </h2>
-
-                <p>
-                    GRIZZLY — место, где мужской стиль приобретает
-                    индивидуальность. Мы уделяем внимание каждой
-                    детали, чтобы результат соответствовал твоему характеру.
-                </p>
-
-                <p>
-                    За плечами — 7 лет опыта, профессиональный подход
-                    и внимание к пожеланиям каждого клиента.
-                </p>
-
-                <div class="experience">
-                    <strong>7+</strong>
-
-                    <div>
-                        <b>ЛЕТ ОПЫТА</b>
-                        <span>В МУЖСКОМ СТИЛЕ</span>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- УСЛУГИ -->
-
-    <section class="services section" id="services">
-
-        <div class="container">
-
-            <div class="section-label">
-                02 — ЧТО МЫ ПРЕДЛАГАЕМ
-            </div>
-
-            <div class="section-heading">
-                <div>
-                    <h2>НАШИ <span>УСЛУГИ</span></h2>
-                    <p>Выбери услугу и узнай подробности.</p>
-                </div>
-            </div>
-
-
-            <!-- ВКЛАДКИ -->
-
-            <div class="service-tabs">
-
-                <button class="service-tab active" data-tab="hair">
-                    Стрижки
-                </button>
-
-                <button class="service-tab" data-tab="beard">
-                    Борода
-                </button>
-
-                <button class="service-tab" data-tab="extra">
-                    Дополнительно
-                </button>
-
-            </div>
-
-
-            <!-- СТРИЖКИ -->
-
-            <div class="price-panel active" id="hair">
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Мужская стрижка</strong>
-                            <small>45–60 минут</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>4 000 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Стрижка с учётом твоего стиля,
-                            формы головы и пожеланий.
-                            Чистая работа и аккуратная укладка.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться%20на%20мужскую%20стрижку."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Стрижка + борода</strong>
-                            <small>60–75 минут</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>6 000 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Комплексная работа над образом:
-                            стрижка и оформление бороды
-                            в едином стиле.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться%20на%20стрижку%20и%20бороду."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Детская стрижка</strong>
-                            <small>30–45 минут · до 13 лет</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>3 000 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Аккуратная стрижка для детей
-                            с учётом возраста и пожеланий.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записать%20ребёнка%20на%20стрижку."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            <!-- БОРОДА -->
-
-            <div class="price-panel" id="beard" hidden>
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Оформление бороды</strong>
-                            <small>30–40 минут</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>2 500 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Коррекция формы, чёткие контуры
-                            и ухоженный вид бороды.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться%20на%20оформление%20бороды."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-            </div>
-
-
-            <!-- ДОПОЛНИТЕЛЬНО -->
-
-            <div class="price-panel" id="extra" hidden>
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Чистка лица</strong>
-                            <small>30–40 минут</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>2 500 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Процедура для ухода за кожей лица.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться%20на%20чистку%20лица."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-
-                <article class="price-item">
-
-                    <button class="price-trigger">
-                        <span class="price-main">
-                            <strong>Восковая депиляция (нос, уши, брови)</strong>
-                            <small>10–20 минут</small>
-                        </span>
-
-                        <span class="price-side">
-                            <b>1 000 ₸</b>
-                            <svg viewBox="0 0 24 24">
-                                <path d="m6 9 6 6 6-6"/>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <div class="price-details">
-                        <p>
-                            Аккуратная коррекция нежелательных волос воском.
-                        </p>
-
-                        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться%20на%20депиляцию."
-                           target="_blank">
-                            Записаться ↗
-                        </a>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- БАННЕР -->
-
-    <section class="banner">
-
-        <div class="container banner-content">
-
-            <div class="section-label">
-                ТВОЙ СТИЛЬ НАЧИНАЕТСЯ ЗДЕСЬ
-            </div>
-
-            <h2>
-                ПОРА ОБНОВИТЬ<br>
-                <span>СВОЙ ОБРАЗ?</span>
-            </h2>
-
+        <div class="hero-buttons">
             <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться."
-               target="_blank"
-               class="btn btn-primary">
-                ЗАПИСАТЬСЯ СЕЙЧАС ↗
+               target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                ЗАПИСАТЬСЯ <span>↗</span>
             </a>
 
+            <a href="#services" class="btn btn-outline">
+                НАШИ УСЛУГИ
+            </a>
         </div>
 
-    </section>
-
-
-    <!-- ОТЗЫВЫ -->
-
-    <section class="reviews section" id="reviews">
-
-        <div class="container">
-
-            <div class="section-label">
-                03 — МНЕНИЕ КЛИЕНТОВ
+        <div class="hero-bottom">
+            <div>
+                <strong>07+</strong>
+                <span>ЛЕТ ОПЫТА</span>
             </div>
-
-            <div class="section-heading">
-                <div>
-                    <h2>ОТЗЫВЫ <span>КЛИЕНТОВ</span></h2>
-                    <p>Впечатления о посещении GRIZZLY.</p>
-                </div>
+            <div>
+                <strong>10:00 — 21:00</strong>
+                <span>ЕЖЕДНЕВНО</span>
             </div>
-
-            <div class="reviews-grid">
-
-                <article class="review-card">
-                    <div class="review-top">
-                        <strong>Александр</strong>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                    <p>Отличная атмосфера, мастер внимательно выслушал пожелания. Результатом доволен.</p>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-top">
-                        <strong>Данияр</strong>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                    <p>Аккуратная работа и приятное обслуживание. Обязательно приду ещё.</p>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-top">
-                        <strong>Илья</strong>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                    <p>Хорошо подобрали форму стрижки. Всё чётко, без лишней суеты.</p>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-top">
-                        <strong>Арман</strong>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                    <p>Понравился сервис и внимание к деталям. Рекомендую барбершоп.</p>
-                </article>
-
-                <article class="review-card">
-                    <div class="review-top">
-                        <strong>Руслан</strong>
-                        <span class="stars">★★★★★</span>
-                    </div>
-                    <p>Удобно записаться, мастер работает внимательно. Хорошее место.</p>
-                </article>
-
+            <div>
+                <strong>УРАЛЬСК</strong>
+                <span>КУНАЕВА, 64</span>
             </div>
+        </div>
 
-            <p class="reviews-note">
-                Демонстрационные отзывы. Перед публикацией замени их реальными отзывами клиентов.
+    </div>
+
+    <div class="hero-number">01 / 03</div>
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=85"
+                 alt="Интерьер барбершопа">
+
+            <div class="image-label">GRIZZLY / URALSK</div>
+        </div>
+
+        <div class="about-content">
+
+            <div class="section-label">01 — О БАРБЕРШОПЕ</div>
+
+            <h2>СТИЛЬ — ЭТО<br><span>ХАРАКТЕР.</span></h2>
+
+            <p>
+                GRIZZLY — место, где мужской стиль приобретает
+                индивидуальность. Мы уделяем внимание каждой
+                детали, чтобы результат соответствовал твоему характеру.
             </p>
 
-        </div>
+            <p>
+                За плечами — 7 лет опыта, профессиональный подход
+                и внимание к пожеланиям каждого клиента.
+            </p>
 
-    </section>
-
-
-    <!-- КОНТАКТЫ -->
-
-    <section class="contacts section" id="contacts">
-
-        <div class="container">
-
-            <div class="section-label">
-                04 — МЫ ЖДЁМ ТЕБЯ
-            </div>
-
-            <h2>НАШИ <span>КОНТАКТЫ</span></h2>
-
-            <div class="contacts-grid">
-
-                <div class="contact-info">
-
-                    <div class="contact-item">
-
-                        <span class="contact-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
-                                <circle cx="12" cy="10" r="2.5"/>
-                            </svg>
-                        </span>
-
-                        <div>
-                            <small>НАШ АДРЕС</small>
-                            <h3>г. Уральск, Кунаева, 64</h3>
-                        </div>
-
-                    </div>
-
-
-                    <div class="contact-item">
-
-                        <span class="contact-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="12" cy="12" r="9"/>
-                                <path d="M12 7v5l3 2"/>
-                            </svg>
-                        </span>
-
-                        <div>
-                            <small>РЕЖИМ РАБОТЫ</small>
-                            <h3>Ежедневно: 10:00 — 21:00</h3>
-                        </div>
-
-                    </div>
-
-
-                    <div class="contact-item">
-
-                        <span class="contact-icon">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M5 3h4l2 5-2.5 1.5a15 15 0 0 0 6 6L16 13l5 2v4c0 1-1 2-2 2C10 20 4 14 3 5c0-1 1-2 2-2Z"/>
-                            </svg>
-                        </span>
-
-                        <div>
-                            <small>ТЕЛЕФОН / WHATSAPP</small>
-                            <h3>
-                                <a href="tel:+77769241974">+7 776 924 19 74</a>
-                            </h3>
-                        </div>
-
-                    </div>
-
-
-                    <div class="social-links">
-
-                        <a href="https://wa.me/77769241974"
-                           target="_blank"
-                           class="social-btn whatsapp">
-
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20.5 3.5A11.9 11.9 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.7-8.4Z"/>
-                            </svg>
-
-                            WHATSAPP
-                        </a>
-
-
-                        <a href="https://www.instagram.com/khans_barber/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="social-btn instagram">
-
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <rect x="3" y="3" width="18" height="18" rx="5"/>
-                                <circle cx="12" cy="12" r="4"/>
-                                <circle cx="17.5" cy="6.5" r="1"/>
-                            </svg>
-
-                            INSTAGRAM
-                        </a>
-
-                    </div>
-
+            <div class="experience">
+                <strong>7</strong>
+                <div>
+                    <b>ЛЕТ ОПЫТА</b>
+                    <span>В МУЖСКОМ СТИЛЕ</span>
                 </div>
-
-
-                <div class="map-wrapper">
-
-                    <iframe
-                        src="https://maps.google.com/maps?q=Кунаева%2064%2C%20Уральск%2C%20Казахстан&z=17&output=embed"
-                        width="100%"
-                        height="100%"
-                        style="border:0"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        title="Карта: Кунаева, 64, Уральск">
-                    </iframe>
-
-                </div>
-
             </div>
 
         </div>
+    </div>
+</section>
 
-    </section>
+
+<!-- SERVICES -->
+
+<section class="services section" id="services">
+    <div class="container">
+
+        <div class="section-label">02 — ЧТО МЫ ПРЕДЛАГАЕМ</div>
+
+        <div class="section-heading">
+            <h2>НАШИ <span>УСЛУГИ</span></h2>
+            <p>Качество в каждой детали.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <span class="service-number">01</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <circle cx="6" cy="6" r="3"/>
+                        <circle cx="6" cy="18" r="3"/>
+                        <path d="m8.5 8.5 12 12M8.5 15.5l12-12M14 6l3-3"/>
+                    </svg>
+                </div>
+
+                <h3>МУЖСКАЯ СТРИЖКА</h3>
+                <p>Стрижка с учётом твоего стиля и предпочтений.</p>
+                <div class="service-price">4 000 ₸</div>
+            </article>
+
+
+            <article class="service-card">
+                <span class="service-number">02</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 3c-5 0-8 4-8 9 0 5 3 9 8 9s8-4 8-9c0-5-3-9-8-9Z"/>
+                        <path d="M8 11c1 2 2 3 4 3s3-1 4-3M9 17h6"/>
+                    </svg>
+                </div>
+
+                <h3>СТРИЖКА + БОРОДА</h3>
+                <p>Комплексный уход за образом.</p>
+                <div class="service-price">6 000 ₸</div>
+            </article>
+
+
+            <article class="service-card">
+                <span class="service-number">03</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M5 21c0-4 3-7 7-7s7 3 7 7"/>
+                    </svg>
+                </div>
+
+                <h3>ДЕТСКАЯ СТРИЖКА</h3>
+                <p>Для детей до 13 лет включительно.</p>
+                <div class="service-price">3 000 ₸</div>
+            </article>
+
+
+            <article class="service-card">
+                <span class="service-number">04</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 3c-4 0-7 3-7 7 0 6 3 10 7 11 4-1 7-5 7-11 0-4-3-7-7-7Z"/>
+                        <path d="M9 12c1 2 5 2 6 0"/>
+                    </svg>
+                </div>
+
+                <h3>ОФОРМЛЕНИЕ БОРОДЫ</h3>
+                <p>Аккуратная форма и ухоженный вид.</p>
+                <div class="service-price">2 500 ₸</div>
+            </article>
+
+
+            <article class="service-card">
+                <span class="service-number">05</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 2 14 8l6 2-6 2-2 6-2-6-6-2 6-2 2-6Z"/>
+                        <path d="m19 16 1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"/>
+                    </svg>
+                </div>
+
+                <h3>ЧИСТКА ЛИЦА</h3>
+                <p>Процедура для ухода за кожей лица.</p>
+                <div class="service-price">2 500 ₸</div>
+            </article>
+
+
+            <article class="service-card">
+                <span class="service-number">06</span>
+
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 2v20M5 7l14 10M19 7 5 17"/>
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </div>
+
+                <h3>ДЕПИЛЯЦИЯ ВОЛОС</h3>
+                <p>Уход и аккуратность в деталях.</p>
+                <div class="service-price">1 000 ₸</div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- BANNER -->
+
+<section class="banner">
+    <div class="container banner-content">
+
+        <div class="section-label">YOUR STYLE STARTS HERE</div>
+
+        <h2>ПОРА ОБНОВИТЬ<br><span>СВОЙ ОБРАЗ?</span></h2>
+
+        <a href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться."
+           target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            ЗАПИСАТЬСЯ СЕЙЧАС ↗
+        </a>
+
+    </div>
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="reviews section" id="reviews">
+    <div class="container">
+
+        <div class="section-label">03 — МНЕНИЕ КЛИЕНТОВ</div>
+
+        <div class="section-heading">
+            <h2>ЧТО <span>ГОВОРЯТ</span></h2>
+            <p>Впечатления после посещения.</p>
+        </div>
+
+        <div class="reviews-slider">
+
+            <button class="review-arrow prev" id="prevReview" aria-label="Предыдущий отзыв">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m15 18-6-6 6-6"/>
+                </svg>
+            </button>
+
+            <div class="reviews-window">
+                <div class="reviews-track" id="reviewsTrack">
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>Отличная атмосфера, внимательное отношение и аккуратная работа. Остался доволен результатом.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">А</div>
+                            <div>
+                                <strong>Александр</strong>
+                                <span>Клиент</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>Хороший сервис, приятная обстановка. Стрижка получилась именно такой, как хотел.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">Д</div>
+                            <div>
+                                <strong>Дмитрий</strong>
+                                <span>Клиент</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>Профессиональный подход и внимание к деталям. Место, куда хочется возвращаться.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">А</div>
+                            <div>
+                                <strong>Артём</strong>
+                                <span>Клиент</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>Всё понравилось: от общения до конечного результата. Рекомендую попробовать.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">М</div>
+                            <div>
+                                <strong>Максим</strong>
+                                <span>Клиент</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p>Отличный барбершоп, качественная работа и комфортная атмосфера.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">И</div>
+                            <div>
+                                <strong>Илья</strong>
+                                <span>Клиент</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <button class="review-arrow next" id="nextReview" aria-label="Следующий отзыв">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="m9 18 6-6-6-6"/>
+                </svg>
+            </button>
+
+        </div>
+
+        <div class="review-dots" id="reviewDots"></div>
+
+    </div>
+</section>
+
+
+<!-- CONTACTS -->
+
+<section class="contacts section" id="contacts">
+    <div class="container">
+
+        <div class="section-label">04 — МЫ ЖДЁМ ТЕБЯ</div>
+
+        <h2>НАШИ <span>КОНТАКТЫ</span></h2>
+
+        <div class="contacts-grid">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <small>НАШ АДРЕС</small>
+                        <h3>г. Уральск, Кунаева, 64</h3>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M12 7v5l3 2"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <small>РЕЖИМ РАБОТЫ</small>
+                        <h3>Ежедневно: 10:00 — 21:00</h3>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2Z"/>
+                        </svg>
+                    </span>
+                    <div>
+                        <small>ТЕЛЕФОН / WHATSAPP</small>
+                        <h3>+7 776 924 19 74</h3>
+                    </div>
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://wa.me/77769241974" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.5 3.5A11.9 11.9 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.7-8.4Z"/>
+                        </svg>
+                        WHATSAPP
+                    </a>
+
+                    <a href="https://www.instagram.com/khans_barber/" target="_blank" rel="noopener noreferrer" class="social-btn instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z"/>
+                        </svg>
+                        INSTAGRAM
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe
+                    src="https://maps.google.com/maps?q=%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D1%83%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0%2C%2064&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0"
+                    loading="lazy"
+                    title="Grizzly Barbershop на карте">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
 
 </main>
 
 
-<!-- ПОДВАЛ -->
+<!-- FOOTER -->
 
 <footer class="footer">
-
     <div class="container footer-content">
 
         <a href="#home" class="logo">
@@ -649,24 +473,7 @@
         <span>© <span id="year"></span> GRIZZLY BARBERSHOP</span>
 
     </div>
-
 </footer>
-
-
-<!-- ПЛАВАЮЩИЙ WHATSAPP -->
-
-<a class="floating-whatsapp"
-   href="https://wa.me/77769241974?text=Здравствуйте!%20Хочу%20записаться."
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Написать в WhatsApp">
-
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.5 3.5A11.9 11.9 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.2-3.7-8.4Z"/>
-    </svg>
-
-</a>
-
 
 <script src="script.js"></script>
 
